@@ -1,5 +1,24 @@
-.venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 模型权重与临时安装日志
 *.pt
+*.onnx
+install-*.log
+
+# 视频结果通常较大，不提交到 Git；截图和 CSV 可保留用于报告
 outputs/*.mp4
+outputs/*.avi
+outputs/*.mov
+
+# 系统文件
+.DS_Store
+Thumbs.db

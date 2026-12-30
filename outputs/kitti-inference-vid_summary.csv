@@ -1,0 +1,5 @@
+class_name,up,down,total
+bus,1,0,1
+car,0,18,18
+truck,0,1,1
+ALL,1,19,20
