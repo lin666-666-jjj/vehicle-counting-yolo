@@ -1,0 +1,21 @@
+{
+  "source": "assets/anpr-demo-video.mp4",
+  "model": "yolov8n.pt",
+  "tracker": "bytetrack.yaml",
+  "device": "cpu",
+  "confidence_threshold": 0.3,
+  "iou_threshold": 0.5,
+  "vehicle_classes": [2, 3, 5, 7],
+  "line_y_ratio": 0.72,
+  "line_y_pixel": 1382,
+  "video_fps": 29.97,
+  "total_frames": 168,
+  "duration_seconds": 5.606,
+  "processing_seconds": 19.873,
+  "counts": {"up": 0, "down": 2, "total": 2},
+  "class_counts": {
+    "car": {"up": 0, "down": 2, "total": 2}
+  },
+  "event_count": 2,
+  "output_video": "outputs/anpr-demo-video_annotated.mp4"
+}

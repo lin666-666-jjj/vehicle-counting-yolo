@@ -1,0 +1,23 @@
+{
+  "source": "assets/kitti-inference-vid.mp4",
+  "model": "yolov8n.pt",
+  "tracker": "bytetrack.yaml",
+  "device": "cpu",
+  "confidence_threshold": 0.3,
+  "iou_threshold": 0.5,
+  "vehicle_classes": [2, 3, 5, 7],
+  "line_y_ratio": 0.78,
+  "line_y_pixel": 288,
+  "video_fps": 30.0,
+  "total_frames": 498,
+  "duration_seconds": 16.6,
+  "processing_seconds": 31.258,
+  "counts": {"up": 1, "down": 19, "total": 20},
+  "class_counts": {
+    "car": {"up": 0, "down": 18, "total": 18},
+    "truck": {"up": 0, "down": 1, "total": 1},
+    "bus": {"up": 1, "down": 0, "total": 1}
+  },
+  "event_count": 20,
+  "output_video": "outputs/kitti-inference-vid_annotated.mp4"
+}
