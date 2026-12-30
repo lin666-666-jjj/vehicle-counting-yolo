@@ -29,7 +29,7 @@ ANPR 道路视频计数瞬间（5.6 秒，168 帧，计数 2 辆）：
 
 - KITTI 演示预览视频（8 秒压缩版）：[`outputs/kitti-demo-preview.mp4`](outputs/kitti-demo-preview.mp4)
 - Word 实验报告：[`docs/车辆自动计数系统实验报告.docx`](docs/车辆自动计数系统实验报告.docx)
-- 完整源码与结果压缩包：[`vehicle-counting-yolo-source.zip`](vehicle-counting-yolo-source.zip)
+- 源码、脚本、测试、截图和结果 CSV/JSON 均可直接在本仓库浏览；完整压缩包随课程提交附件提供。
 
 ## 3. 项目结构
 
